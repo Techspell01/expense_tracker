@@ -1,4 +1,4 @@
-# 💫 SpendStar — Expense Tracker
+# SpendStar — Expense Tracker
 
 A sleek, dark-themed expense tracker web app with animated starfield background, cursor smoke effect, and pie chart analytics.
 
@@ -25,7 +25,7 @@ expense_tracker/
 
 ---
 
-## 🚀 Step-by-Step Setup in VS Code (Windows)
+##  Step-by-Step Setup in VS Code (Windows)
 
 ### STEP 1 — Install Python
 1. Go to https://python.org/downloads
